@@ -7,7 +7,7 @@ dependencies = [
     "grpclib[protobuf]>=0.4.7",
     "httpx>=0.28",
     "sqlalchemy>=2.0",
-    "starlette>=0.46",
+    "starlette>=1.0.1",
     "typer>=0.24.1",
     "uvicorn[standard]>=0.34",
 ]
